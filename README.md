@@ -68,5 +68,6 @@ Kod yapısı:
 ## Katkı ve lisans
 
 - [Katkı rehberi](CONTRIBUTING.md)
+- [Davranış kuralları](CODE_OF_CONDUCT.md)
 - [Güvenlik açığı bildirme](SECURITY.md)
 - [MIT lisansı](LICENSE)
